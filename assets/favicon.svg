@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#070d1a"/>
+  <path d="M32 6l22 13v26L32 58 10 45V19z" fill="none" stroke="#ffa42e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 6l22 13v26L32 58 10 45V19z" fill="rgba(95,211,255,.12)"/>
+  <text x="32" y="40" text-anchor="middle" font-family="monospace" font-weight="700" font-size="22" fill="#e9f1ff">LM</text>
+</svg>
